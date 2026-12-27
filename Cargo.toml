@@ -11,3 +11,4 @@ keywords = ["lectionary", "liturgy", "prayer-book", "church"]
 categories = ["command-line-utilities", "date-and-time"]
 
 [dependencies]
+serde = { version = "1.0.230", features = ["derive"] }
