@@ -3,6 +3,8 @@
 
 mod date;
 mod reference;
+mod table;
 
 pub use date::{BadDate, Date, days_in_month, is_leap_year, month_name, parse_month};
 pub use reference::{BadReference, Passage, format_reference, parse_passage, parse_reference};
+pub use table::{Lesson, Office, Readings, for_date, for_month, lookup, lookup_month};
