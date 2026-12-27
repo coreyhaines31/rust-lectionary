@@ -1,0 +1,13 @@
+[package]
+name = "lectionary"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Morning and Evening Prayer lessons for a date from the 1871 revision of the 1662 Book of Common Prayer Table of Lessons, as references only"
+license = "MIT"
+repository = "https://github.com/coreyhaines31/rust-lectionary"
+readme = "README.md"
+keywords = ["lectionary", "liturgy", "prayer-book", "church"]
+categories = ["command-line-utilities", "date-and-time"]
+
+[dependencies]
